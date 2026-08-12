@@ -7,6 +7,7 @@ I enjoy turning ambiguous product ideas into working software—from data-rich t
 ## Selected work
 
 - [Paideia Framework](https://github.com/LautaroGartner/paideia-framework) — an experimental TypeScript framework for generating inspectable, self-describing software systems and CLI tooling.
+- [Agentify](https://www.npmjs.com/package/@lautarogartner/agentify) — an npm package for generating agent-readable runtime artifacts for websites.
 - [Lubook](https://github.com/LautaroGartner/Lubook) — a privacy-focused social application built with Rails 8 and Hotwire, featuring authorization, caching, background jobs, rate limiting, and comprehensive tests.
 - [Outfind](https://github.com/LautaroGartner/Outfind) — a Rails platform for local-business lead discovery, contact enrichment, subscription billing, and outreach-ready CSV exports.
 - [Room Signal](https://github.com/LautaroGartner/roomsignal) — a mobile-first event networking PWA with interest-based recommendations, private messaging, Supabase Realtime, and row-level security.
