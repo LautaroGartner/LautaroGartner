@@ -20,4 +20,4 @@ I enjoy turning ambiguous product ideas into working software—from data-rich t
 - Developer tooling and inspectable software
 - Early-stage product engineering
 
-[Portfolio](https://lautarogartner.com) · [LinkedIn](https://www.linkedin.com/in/lautarogartner)
+[Technical blog](https://lautarogartner.com) · [LinkedIn](https://www.linkedin.com/in/lautarogartner)
